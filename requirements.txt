@@ -1,0 +1,6 @@
+fastapi
+python-multipart
+google-genai
+rank-bm25
+numpy
+pillow
